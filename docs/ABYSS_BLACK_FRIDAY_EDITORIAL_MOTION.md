@@ -1,114 +1,103 @@
 # ABYSS BLACK FRIDAY — Sistema de Motion Editorial
 
-> Documento de producción basado en las piezas de identidad visual proporcionadas por Cristian. La imagen maestra gobierna el diseño; animación no significa rediseñar.
+> Fuente de verdad visual: los dos afiches originales proporcionados por el usuario (Tattoo y Jewelry/Piercing). Son masters de dirección de arte; la animación los interpreta, no los rediseña.
 
-## 1. Identidad visual aprobada
+## 1. Identidad visual oficial
 
-- **Dirección:** editorial de lujo, dark tattoo studio, fotografía real, diseño técnico minimalista.
-- **Paleta:** negro, carbón, blanco hueso, plata/gris humo y champagne/oro envejecido muy apagado.
-- **Excluir:** neón violeta, cyberpunk, LED, degradados dorados saturados y estética de plantilla genérica.
-- **Titular:** serif display de alto contraste, monumental; BLACK / FRIDAY.
-- **Categoría:** TATTOO / JEWELRY / PIERCING con tracking amplio.
-- **Oferta:** numeración editorial (01, 02, 03, 04), números serif destacados y microcopy sans-serif.
-- **Gráfica:** marcos finos, retícula, puntos, crosshairs, líneas técnicas, coordenadas, diagramas, emblema circular ABYSS y humo discreto.
-- **Fotografía:** assets reales. Preservar tatuajes, anatomía, piezas de joyería, identidad y proporciones; no regenerar ni deformar.
+- **Dirección:** editorial oscura, sofisticada, técnica y cinematográfica; estética de campaña impresa de lujo.
+- **Paleta:** negro profundo, carbón, blanco editorial/blanco hueso, plata y gris humo; acento champagne/oro envejecido muy apagado.
+- **Prohibido:** neón violeta, cyberpunk, LED, gradientes dorados saturados, estética futurista genérica o plantilla comercial.
+- **Titular:** serif display de alto contraste, monumental: BLACK / FRIDAY.
+- **Categorías:** TATTOO / JEWELRY / PIERCING en mayúsculas con tracking amplio.
+- **Ofertas:** números serif destacados (01, 02, 03, 04); precios grandes y microcopy sans-serif.
+- **Gráfica:** marcos blancos finos superpuestos, retículas, puntos, crosshairs, líneas de construcción, coordenadas, diagramas, emblema circular ABYSS y humo discreto.
+- **Fotografía:** usar las fotografías reales de los afiches y assets aprobados. Preservar tatuajes, anatomía, piezas, caras, logotipo y proporciones. No regenerar ni deformar.
 
-## 2. Principio de animación
+## 2. Composición y comportamiento
 
-Animar el afiche como una composición multicapa 2.5D. Mantener diseño, jerarquía, contenido y composición originales.
+La composición maestra es asimétrica y editorial: titular serif de gran escala, paneles fotográficos enmarcados, bloques numerados, información técnica pequeña y líneas geométricas. Algunos elementos pueden sobresalir parcialmente de sus marcos, como en los afiches originales.
 
-### Técnicas permitidas
-- Reveal de máscara para titulares y fotografía.
-- Push-in/pull-back lento; desplazamiento lateral corto.
-- Parallax 2.5D de fondo, gráficos, marcos, fotografía y tipografía.
-- Line-draw de marcos y líneas técnicas.
-- Tracking y stagger tipográfico moderados.
-- Entradas editoriales de números y oferta.
-- Humo volumétrico muy lento, sin tapar contenido.
-- Reflejo plateado/champagne muy discreto.
-- Grano fino y textura de impresión.
-- Match-cut y transiciones motivadas por los marcos.
+### Motion language
+- Push-in cinematográfico lento, con desplazamiento lateral mínimo.
+- Parallax 2.5D entre fondo, fotografía, marcos y elementos gráficos; nunca simular profundidad que deforme los sujetos.
+- Reveal tipográfico mediante máscaras, desplazamiento vertical corto y tracking moderado.
+- Line-draw de marcos, retículas, crosshairs y líneas técnicas.
+- Paneles fotográficos revelados por máscaras; conservar bordes limpios.
+- Números de oferta con entrada editorial y pausa para lectura.
+- Humo volumétrico sutil, lento y detrás del contenido.
+- Reflejos plateados/champagne discretos, grano fino y textura de impresión.
+- Transiciones motivadas por los propios marcos y cortes limpios al ritmo sonoro.
 
 ### Evitar
-- Distorsión o morph de letras, logos, tatuajes, caras, cuerpos o productos.
-- Reescritura generativa del texto del afiche.
-- Glitch intenso, flashes, shake, partículas aleatorias, neón, zooms agresivos, blur excesivo.
-- Efectos que reduzcan la legibilidad o alteren precios/condiciones.
+- Morph o distorsión de letras, logo, tatuajes, rostros, anatomía o joyería.
+- Reescritura generativa de textos, precios o condiciones.
+- Glitch intenso, flashes, shake, partículas aleatorias, neón, zooms agresivos y blur excesivo.
+- Humo sobre los precios, microtexto o CTA.
+- Animar todos los elementos simultáneamente.
 
-## 3. Adaptación vertical 9:16
+## 3. Adaptación a Reels
 
-No recortar mecánicamente el afiche horizontal. Recomponer el contenido en paneles verticales manteniendo el mismo sistema editorial:
-1. titular / categoría en el área superior;
-2. fotografías como paneles con marcos finos;
-3. oferta y numeración en zona central;
-4. logo, ubicación y CTA en zona inferior.
+No aplicar un recorte automático del afiche horizontal. Recomponer en vertical manteniendo su lenguaje: headline arriba, fotografía en paneles, oferta y numeración en zona central, emblema y CTA en la zona inferior. La recomposición debe revisarse en pantalla móvil y respetar las zonas seguras de Instagram/TikTok/Shorts.
 
-Formato de entrega social: 1080×1920, 30 fps, 15 s (450 frames) por Reel, H.264 MP4. Reservar safe areas para interfaz de Reels/TikTok/Shorts. Si se genera una versión 60 fps, exportar también una versión social de 30 fps y verificar motion cadence.
+- Formato: 9:16, 1080 × 1920, 30 fps, 15 segundos (450 frames).
+- Códec: H.264 / MP4, pixel format yuv420p, faststart.
+- Audio: el pipeline genera masters silenciosos; música y SFX originales/licenciados se agregan en postproducción.
+- El renderer actual genera seis escenas de 2,5 s. Cada escena se compone directamente a 1080 × 1920 (sin master intermedio 720p) y recibe un push-in mínimo.
+- Alcance honesto: 2.5D editorial basado en afiches. No es reconstrucción 3D real, ni rig tipográfico por carácter, ni separación automática perfecta de capas.
 
-## 4. Estructura común de la trilogía (15 s)
+## 4. Storyboard común (15 s)
 
-- **00–02:** Hook editorial: línea dibujada, marco y headline revelado.
-- **02–05:** Reveal de fotografía/paneles con parallax y micrográfica.
-- **05–09:** Oferta principal; texto dominante, pausa para lectura.
-- **09–12:** Beneficio secundario o detalles de producto; paneles/numeración.
-- **12–15:** Logo ABYSS + CTA + WhatsApp, hold estable.
+- **00–02:** línea fina y marco se dibujan; headline aparece mediante máscara.
+- **02–05:** fotografía/paneles se revelan; parallax lento y micrográfica.
+- **05–09:** oferta principal; tipografía dominante y pausa legible.
+- **09–12:** segundo beneficio, detalle de producto o gift card.
+- **12–15:** emblema ABYSS, dirección y WhatsApp; cierre estable.
 
-Ritmo: hook inmediato, lectura clara, pocos movimientos por plano, pausas deliberadas. No animar todo simultáneamente.
-
-## 5. Adaptaciones por pieza
+## 5. Mensajes comerciales aprobados
 
 ### Reel 01 — TATTOO
-- Hero: fotografía real de tatuajes; BLACK FRIDAY / TATTOO.
-- Transiciones: stencil/máscara, line reveal, paneles editoriales.
-- Oferta: 25% OFF en tatuajes sobre $50.000.
-- Para tatuajes sobre $60.000, comunicar elección de **un** beneficio: 25% OFF **o** perforación básica gratis; promociones no acumulables.
-- No sugerir que se reciben ambos beneficios.
+- 25% OFF en tatuajes sobre $50.000.
+- Para tatuajes sobre $60.000, el cliente elige **un** beneficio: 25% OFF **o** una perforación básica gratis.
+- Los beneficios no son acumulables. No mostrar ambas opciones como beneficio conjunto.
 - CTA: RESERVA TU SESIÓN · ABYSS TATTOO STUDIO · SAN BERNARDO · WhatsApp +56 9 4778 6839.
 
 ### Reel 02 — JEWELRY
-- Hero: macro real de joyería; reflejo metálico y rotación sutil solo si el asset permite.
-- Transiciones: marcos, wipes geométricos, line-draw, reflejo de plata.
-- Oferta: compra de joyería sobre $25.000 = servicio de perforación gratis con joyería básica incluida, en perforaciones participantes y sujeto a evaluación/condiciones.
+- Compra de joyería sobre $25.000: servicio de perforación gratis con joyería básica incluida.
+- Comunicar condiciones/participación de perforaciones sin inventar exclusiones ni prometer upgrades.
 - CTA: CONSULTA Y RESERVA · WhatsApp +56 9 4778 6839.
 
 ### Reel 03 — PIERCING
-- Hero: fotografía real, composición anatómica respetuosa y marcos circulares.
-- Transiciones: reveal de círculo, paneles, micro tracking.
-- Oferta: perforaciones seleccionadas a $25.000 (seleccionadas que normalmente superan $30.000).
+- Perforaciones seleccionadas a $25.000; corresponden a las seleccionadas cuyo precio normal supera $30.000.
 - No mostrar sangre ni procedimientos inseguros.
 - CTA: RESERVA TU PERFORACIÓN · José Joaquín Pérez 528, San Bernardo · WhatsApp +56 9 4778 6839.
 
-### Gift card (módulo opcional o cuarta pieza)
-- +25% de saldo adicional sobre la compra. Mostrar ejemplo solo si se verifica el monto y las condiciones vigentes.
-- No añadir condiciones no aprobadas.
+### Gift card
+- +25% de saldo adicional.
+- Ejemplos de saldo solo si se validan con las condiciones comerciales vigentes.
+- No añadir restricciones no aprobadas.
 
-## 6. Sound design
+## 6. Fechas y datos variables
 
-Sonido cinematográfico minimalista:
-- ambiente bajo y oscuro;
-- impactos metálicos suaves;
-- textura de papel/impresión;
-- risers breves y reverses;
-- bass discreto;
-- campana/cristal muy sutil en CTA.
+Los afiches de referencia muestran preventa 26/11 y vigencia 26 NOV — 02 DIC. Antes de reutilizar esta skill o renderizar una campaña posterior, validar que fechas, disponibilidad y condiciones sigan vigentes. No dejar fechas pasadas en nuevas piezas.
 
-Sin EDM agresivo ni SFX constantes. Sincronizar headline, números, marcos y CTA; mantener audio bajo el texto final.
+## 7. Sound design
 
-## 7. QA obligatorio
+Ambiente cinematográfico bajo, impactos metálicos suaves, textura de papel/impresión, reverses breves, bass discreto y detalle cristalino sutil en el CTA. Evitar EDM agresivo y SFX constantes. Sincronizar headline, marcos, números y CTA; no competir con la lectura.
 
-- Revisar texto y precios contra las condiciones aprobadas antes de exportar.
-- No inventar ni mezclar beneficios.
-- Texto sin errores y legible en teléfono.
-- No deformar el arte fuente ni los logos.
-- Safe areas, contraste y duración suficiente del CTA.
-- Revisar versión con sonido y mute.
-- Confirmar 9:16, resolución, FPS, códec y reproducción.
-- Revisar frame-by-frame cualquier texto generado o composición asistida por IA.
-- Confirmar que el render final se reproduce y que no se usan promociones vencidas.
+## 8. QA obligatorio
 
-## 8. Skills, herramientas y referencias
+- Comparar cada salida con los afiches fuente: paleta, serif, marcos, retículas, fotografía y emblema.
+- Revisar ortografía, precios y condiciones contra el bloque comercial anterior.
+- Revisar legibilidad real en móvil y safe areas.
+- Confirmar que humo y reflejos no ocultan texto.
+- No deformar ni inventar tatuajes, anatomía, joyería o logo.
+- Revisar versión muteada y con audio.
+- Verificar reproducción, 1080 × 1920, 30 fps, 15 s, H.264 y yuv420p con ffprobe.
+- No declarar render completo si faltan los dos archivos de entrada o no se inspeccionaron los MP4 finales.
 
-Repositorios de referencia (consultar licencias y disponibilidad antes de integrar):
+## 9. Skills, herramientas y referencias
+
+Repositorios de referencia (revisar contenido/licencia antes de integrar; enlazar no equivale a instalar):
 - Motion Skills: https://github.com/iart-ai/motion-skills
 - Kinetic Typography Skills: https://github.com/iart-ai/kinetic-typography-skills
 - Motion Design Skills: https://github.com/iart-ai/motion-design-skills
@@ -117,11 +106,10 @@ Repositorios de referencia (consultar licencias y disponibilidad antes de integr
 - Remotion: https://www.remotion.dev/
 - GSAP: https://gsap.com/
 - Blender: https://www.blender.org/
-- DaVinci Resolve: https://www.blackmagicdesign.com/products/davinciresolve
+- DaVinci Resolve: https://www.blackmagicdesign.com/products/davinciresolve/
 
-Workflow sugerido: storyboard → asset audit → diseño/composición → animación → edición/sonido → export → QA. Preferir herramientas gratuitas/open-source cuando la calidad y licencia lo permitan. No afirmar que una skill externa fue instalada: estas son referencias para investigación/adopción.
+Preferir herramientas gratuitas/open-source cuando cumplan la calidad requerida. Flujo: asset audit → storyboard → recomposición → animación → sonido → export → QA.
 
-## 9. Prompt de dirección para Image-to-Video
+## 10. Prompt maestro image-to-video
 
-Use the supplied ABYSS BLACK FRIDAY poster as the exact design reference. Animate the original editorial layout as restrained premium 2.5D motion graphics. Preserve the original headline, typography, photography, tattoo artwork, jewelry, emblem, frames, microcopy, prices, promotional conditions and monochrome black/white/silver with muted champagne palette. Create a slow cinematic push-in, subtle parallax between background, technical graphics, frames, photos and foreground type; draw thin borders and construction lines; reveal photo panels with clean masks; animate offer numerals with restrained stagger; add barely visible smoke and fine print grain. Keep all text sharp, unchanged, readable and stable. Do not redesign, regenerate or distort source details. No neon, cyberpunk, violet LED, aggressive glitch, random particles, excessive camera shake, text morphing, anatomy changes, product changes or effects that obscure offers. Editorial luxury advertising, minimal and deliberate motion, strong contrast, readable final CTA.
-
+Use the two supplied ABYSS BLACK FRIDAY posters as the exact art-direction masters. Animate the original dark luxury editorial identity, not a redesign. Preserve the monumental high-contrast serif BLACK FRIDAY headline, original photos, tattoo artwork, jewelry, anatomy, circular skull emblem, fine white frames, overlapping panels, dotted grids, crosshairs, construction lines, microcopy, prices and offer conditions. Use black, charcoal, editorial white, silver, smoke gray and restrained aged-champagne accents only. Create a slow cinematic push-in, subtle 2.5D parallax, clean photo-mask reveals, fine line-draw, restrained tracking/stagger, slow smoke behind the text and subtle print grain. Keep every letter and commercial detail crisp and unchanged. No neon violet, cyberpunk, generic futuristic styling, redesign, new typography, text morphing, altered faces/body/tattoos/jewelry, aggressive glitch, random particles, camera shake or obscured CTA.
