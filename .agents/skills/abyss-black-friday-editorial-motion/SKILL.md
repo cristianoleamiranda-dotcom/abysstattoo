@@ -1,40 +1,39 @@
 ---
 name: abyss-black-friday-editorial-motion
-description: Production guidance for ABYSS Tattoo Studio Black Friday campaign Reels based on the approved black editorial poster identity. Use when animating or adapting tattoo, jewelry, piercing, offer, or gift-card campaign artwork.
+description: Production guidance and reproducible render pipeline for ABYSS Tattoo Studio Black Friday Reels using the user's approved dark editorial poster identity.
 ---
 
-# ABYSS Black Friday Editorial Motion Skill
+# ABYSS Black Friday Editorial Motion
 
-Read `docs/ABYSS_BLACK_FRIDAY_EDITORIAL_MOTION.md` and `docs/production/ABYSS_BLACK_FRIDAY_RENDER_PACK.md` before creating campaign outputs.
+Read `docs/ABYSS_BLACK_FRIDAY_EDITORIAL_MOTION.md` and `docs/production/ABYSS_BLACK_FRIDAY_RENDER_PACK.md` before producing campaign outputs.
 
-## Approved art direction
-- The user's supplied posters are the art-direction masters. Do not redesign.
-- Preserve source photos, tattoos, anatomy, jewelry, logo, text, prices, and conditions.
-- Editorial black/white/silver with muted champagne accents. No neon violet or cyberpunk.
-- Use restrained 2.5D parallax, mask reveals, line-draw, typography tracking/stagger, subtle smoke, fine grain and controlled camera motion.
-- Never rely on generative video to render exact promotional copy; use verified overlays.
-- Vertical adaptation is a deliberate recomposition, not a blind crop.
-- Use the official offer rules from the campaign doc; do not stack or imply combined benefits.
-- Free/open-source tools are preferred where viable; verify licenses. External skills are references, not automatically installed.
+## Source of truth
+- The user's two supplied campaign posters are the visual masters.
+- Preserve their dark editorial composition: monumental high-contrast serif, black/white/silver/smoke-gray, muted aged-champagne accents, fine overlapping frames, grids, crosshairs, microcopy, real tattoo/jewelry photography and circular ABYSS skull emblem.
+- No neon violet, cyberpunk, generic futuristic look or redesign.
+- Recompose for vertical; never blindly crop the horizontal poster.
+- Preserve source photos, tattoos, anatomy, jewelry, logo, spelling, prices and promotional conditions.
 
-## Reproducible poster render pipeline
-Script: `scripts/render_black_friday_campaign.py`
-Input posters:
+## Motion direction
+Slow cinematic push-in; restrained 2.5D parallax; mask reveals; line-draw frames; subtle tracking/stagger; slowly moving smoke behind content; fine print grain; restrained metallic reflection. No text morphing, anatomy/product distortion, aggressive glitch, random particles, shake or CTA obstruction.
+
+## Commercial guardrails
+- Tattoos over $50,000: 25% off.
+- Tattoos over $60,000: choose one benefit—25% off OR one basic piercing free. Never stack.
+- Jewelry purchase over $25,000: free piercing service with basic jewelry included.
+- Selected piercings: $25,000 (normally over $30,000).
+- Gift cards: +25% balance.
+- Poster dates: PREVENTA 26/11; 26 NOV — 02 DIC. Validate date validity before publishing/reusing.
+
+## Reproducible render
+Script: `scripts/render_black_friday_campaign.py`.
+Inputs:
 - `assets/campaign/black-friday-tattoo.jpg`
 - `assets/campaign/black-friday-jewelry-piercing.jpg`
 
-Install `requirements-motion.txt`, then run the script. Outputs are written to `film/black-friday/`: scene cards and silent H.264 masters at 1080×1920, 30 fps, 15 seconds. It uses editorial poster crops, blurred backplanes, camera zoom/pan, typography overlays, six scene cuts and a WhatsApp end card.
+Install `requirements-motion.txt`, then run the script. It fails clearly if source posters are absent. It creates six 2.5-second scenes per Reel, composed at native 1080 × 1920 / 30 fps, then exports silent H.264 MP4 masters. This is restrained poster-based 2.5D, not true 3D or a complete sound mix.
 
-This is a restrained poster-based 2.5D motion treatment, not a true 3D reconstruction or character-level typography rig. For a higher-end pass, separate type into alpha layers and animate line/word stagger, tracking and mask reveals in Remotion/GSAP or After Effects.
+## QA
+Verify the actual MP4s with ffprobe and inspect the frames on mobile. Check 1080 × 1920, 30 fps, 15.000 seconds, H.264/yuv420p, readability, safe areas, source fidelity, logo, offers and CTA. Never claim successful renders without the source files and output files being present and inspected.
 
-## Workflow
-1. Inspect the supplied poster and check dates, copy, pricing and conditions.
-2. Build the vertical storyboard and safe-area layout.
-3. Preserve source artwork; composite campaign typography as editable layers.
-4. Animate camera and typography with controlled timing, easing and beat sync.
-5. Add original/licensed sound design after the silent master render.
-6. QA: spelling, offer conditions, mobile readability, safe areas, source fidelity, playback, codec, FPS and duration.
-7. Deliver MP4s, source/project, previews, QA report and concise change log.
-
-## Negative constraints
-No redesign, neon, cyberpunk, aggressive glitch, random particles, distortion, morphing text, altered tattoos/jewelry/anatomy, excessive motion blur, obscured CTA, expired offers, unverified prices, unsafe procedure imagery or claims of true 3D when using flat poster assets.
+External repositories/tools are references only unless separately installed and verified. Prefer free/open-source tools when appropriate; check licenses.
