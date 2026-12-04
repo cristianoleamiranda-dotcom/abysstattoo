@@ -1,0 +1,21 @@
+{
+  "project": {
+    "name": "ABYSS Tattoo Studio — Reel original 15s",
+    "max_duration_seconds": 15,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspect_ratio": "9:16",
+    "draft_profile": "low-resolution-preview",
+    "final_profile": "1080x1920-h264"
+  },
+  "brand_tokens": "assets/brand/tokens.json",
+  "logo": "assets/logo_abyss_256.png",
+  "source_policy": "explicit_allowlist_only",
+  "assets": [],
+  "approval": {
+    "draft_requires_review": true,
+    "final_requires_explicit_approval": true,
+    "publish_automatically": false
+  }
+}
