@@ -1,0 +1,45 @@
+name: ABYSS Reel Factory — Preflight
+
+on:
+  workflow_dispatch:
+  pull_request:
+    branches: [main]
+    paths:
+      - "campaigns/reel-15s/**"
+      - "scripts/validate_reel_manifest.py"
+      - "tests/test_validate_reel_manifest.py"
+      - ".github/workflows/abyss-reel-factory.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: abyss-reel-factory-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  preflight:
+    name: Test and validate approved source manifest
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Test validation rules
+        run: python -m unittest discover -s tests -v
+
+      - name: Validate production manifest
+        run: python scripts/validate_reel_manifest.py --report reel-factory-report.json
+
+      - name: Upload preflight report
+        uses: actions/upload-artifact@v4
+        with:
+          name: abyss-reel-factory-preflight
+          path: reel-factory-report.json
+          if-no-files-found: error
+          retention-days: 14
